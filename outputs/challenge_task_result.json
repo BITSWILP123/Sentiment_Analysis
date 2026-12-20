@@ -1,0 +1,45 @@
+{
+  "challenge_post": "I was excited about the new update because the interface looks much cleaner. But the app keeps crashing whenever I try to make a payment. The support team has not responded, and I am honestly furious.",
+  "structured_output": {
+    "post_id": "CHALLENGE_001",
+    "overall_sentiment": "Negative",
+    "emotions_expressed": [
+      {
+        "emotion": "Excitement",
+        "stage_or_role": "Initial Expectation",
+        "evidence": "I was excited about the new update because the interface looks much cleaner."
+      },
+      {
+        "emotion": "Frustration",
+        "stage_or_role": "Customer Experience",
+        "evidence": "But the app keeps crashing whenever I try to make a payment. The support team has not responded, and I am honestly furious."
+      }
+    ],
+    "aspect_sentiments": [
+      {
+        "aspect": "App Interface/UX",
+        "sentiment": "Positive",
+        "evidence": "The interface looks much cleaner."
+      },
+      {
+        "aspect": "Payment Functionality/App Stability",
+        "sentiment": "Negative",
+        "evidence": "The app keeps crashing whenever I try to make a payment."
+      },
+      {
+        "aspect": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "The support team has not responded."
+      }
+    ],
+    "should_be_negative": true,
+    "should_be_negative_explanation": "Despite the initial positive comment about the interface, the overall sentiment is negative due to multiple complaints about crashes, poor support response, and frustration.",
+    "confidence": 0.95,
+    "justification": "The combination of multiple aspects expressing negative sentiments outweighs the positive one, leading to an overall negative sentiment. The high confidence score reflects the strong presence of negative elements in the post."
+  },
+  "prompt_and_response": {
+    "system_prompt": "You are an NLP analyst performing aspect-based sentiment and emotion analysis.\nEvaluate each aspect independently based on its own clause:\n- Positive comments (e.g., \"interface looks much cleaner\") -> aspect sentiment is \"Positive\".\n- Complaints about crashes or unresponsive support -> aspect sentiment is \"Negative\".\n- If core functionality (payments) fails and support is unresponsive, overall_sentiment MUST be \"Negative\".\n\nReturn ONLY a single valid JSON object (no markdown fences) with these exact keys:\n- \"post_id\": \"CHALLENGE_001\"\n- \"overall_sentiment\": \"Positive\" | \"Negative\" | \"Neutral\"\n- \"emotions_expressed\": list of {\"emotion\": string, \"stage_or_role\": string, \"evidence\": string}\n- \"aspect_sentiments\": list of {\"aspect\": string, \"sentiment\": \"Positive\" | \"Negative\" | \"Neutral\", \"evidence\": string}\n- \"should_be_negative\": boolean\n- \"should_be_negative_explanation\": string\n- \"confidence\": float between 0.0 and 1.0\n- \"justification\": string\n",
+    "user_prompt": "Analyze this social media post in detail:\n\"I was excited about the new update because the interface looks much cleaner. But the app keeps crashing whenever I try to make a payment. The support team has not responded, and I am honestly furious.\"\n\nMake sure you:\n1. Determine the overall sentiment and identify all emotions expressed (including emotional shift).\n2. Identify every distinct aspect/topic (app interface/UI, payment functionality/app stability, customer support) and assign sentiment to each.\n3. Explain clearly whether the overall sentiment should be Negative despite the positive comment about the interface.\n4. Return a confidence score between 0 and 1 and briefly justify the classification.\n\nReturn ONLY valid JSON.",
+    "raw_response": "```json\n{\n    \"post_id\": \"CHALLENGE_001\",\n    \"overall_sentiment\": \"Negative\",\n    \"emotions_expressed\": [\n        {\n            \"emotion\": \"Excitement\",\n            \"stage_or_role\": \"Initial Expectation\",\n            \"evidence\": \"I was excited about the new update because the interface looks much cleaner.\"\n        },\n        {\n            \"emotion\": \"Frustration\",\n            \"stage_or_role\": \"Customer Experience\",\n            \"evidence\": \"But the app keeps crashing whenever I try to make a payment. The support team has not responded, and I am honestly furious.\"\n        }\n    ],\n    \"aspect_sentiments\": [\n        {\n            \"aspect\": \"App Interface/UX\",\n            \"sentiment\": \"Positive\",\n            \"evidence\": \"The interface looks much cleaner.\"\n        },\n        {\n            \"aspect\": \"Payment Functionality/App Stability\",\n            \"sentiment\": \"Negative\",\n            \"evidence\": \"The app keeps crashing whenever I try to make a payment.\"\n        },\n        {\n            \"aspect\": \"Customer Support\",\n            \"sentiment\": \"Negative\",\n            \"evidence\": \"The support team has not responded.\"\n        }\n    ],\n    \"should_be_negative\": true,\n    \"should_be_negative_explanation\": \"Despite the initial positive comment about the interface, the overall sentiment is negative due to multiple complaints about crashes, poor support response, and frustration.\",\n    \"confidence\": 0.95,\n    \"justification\": \"The combination of multiple aspects expressing negative sentiments outweighs the positive one, leading to an overall negative sentiment. The high confidence score reflects the strong presence of negative elements in the post.\"\n}\n```"
+  }
+}

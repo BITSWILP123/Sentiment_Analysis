@@ -1,0 +1,17 @@
+{
+  "total_raw_posts": 120,
+  "missing_or_empty_removed": 0,
+  "missing_post_ids": [],
+  "duplicates_removed": 3,
+  "duplicate_post_ids": [
+    "TW_069",
+    "TW_100",
+    "TW_103"
+  ],
+  "final_clean_posts": 117,
+  "posts_with_urls_cleaned": 11,
+  "posts_with_mentions_normalized": 120,
+  "posts_with_preserved_hashtags": 26,
+  "boilerplate_hashtags_removed": 0,
+  "posts_with_preserved_emojis": 21
+}
