@@ -1,0 +1,200 @@
+{
+  "total_posts_analyzed": 117,
+  "average_confidence": 0.913,
+  "sentiment_distribution": {
+    "Positive": {
+      "count": 57,
+      "percentage": 48.72
+    },
+    "Negative": {
+      "count": 32,
+      "percentage": 27.35
+    },
+    "Neutral": {
+      "count": 28,
+      "percentage": 23.93
+    }
+  },
+  "emotion_distribution": [
+    {
+      "emotion": "joy",
+      "count": 49,
+      "percentage": 41.88
+    },
+    {
+      "emotion": "Other",
+      "count": 40,
+      "percentage": 34.19
+    },
+    {
+      "emotion": "frustration",
+      "count": 12,
+      "percentage": 10.26
+    },
+    {
+      "emotion": "uncertainty",
+      "count": 9,
+      "percentage": 7.69
+    },
+    {
+      "emotion": "excitement",
+      "count": 4,
+      "percentage": 3.42
+    },
+    {
+      "emotion": "sadness",
+      "count": 3,
+      "percentage": 2.56
+    }
+  ],
+  "topic_distribution": [
+    {
+      "topic": "service quality",
+      "count": 59,
+      "percentage": 50.43,
+      "positive": 35,
+      "neutral": 4,
+      "negative": 20
+    },
+    {
+      "topic": "Other",
+      "count": 19,
+      "percentage": 16.24,
+      "positive": 7,
+      "neutral": 7,
+      "negative": 5
+    },
+    {
+      "topic": "flight operations & delays",
+      "count": 16,
+      "percentage": 13.68,
+      "positive": 5,
+      "neutral": 7,
+      "negative": 4
+    },
+    {
+      "topic": "pricing & booking",
+      "count": 13,
+      "percentage": 11.11,
+      "positive": 5,
+      "neutral": 5,
+      "negative": 3
+    },
+    {
+      "topic": "brand reputation",
+      "count": 6,
+      "percentage": 5.13,
+      "positive": 4,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "topic": "baggage & boarding",
+      "count": 4,
+      "percentage": 3.42,
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0
+    }
+  ],
+  "recurring_concerns": [
+    {
+      "topic": "service quality",
+      "negative_posts": 20,
+      "share_of_negative_pct": 62.5,
+      "dominant_emotion": "frustration",
+      "avg_confidence": 0.9,
+      "sample_evidences": [
+        "lives in Tulsa, waiting for a chance",
+        "phone dead, refund confirmation",
+        "how to get one"
+      ]
+    },
+    {
+      "topic": "Other",
+      "negative_posts": 5,
+      "share_of_negative_pct": 15.6,
+      "dominant_emotion": "Other",
+      "avg_confidence": 0.92,
+      "sample_evidences": [
+        "Why can we no longer change trips with a companion online? Been doing it for years, now get message can't be done online?",
+        "Customer relations still not open....in Texas?!",
+        "I had to switch airlines and eat the difference (which was not insubstantial)"
+      ]
+    },
+    {
+      "topic": "flight operations & delays",
+      "negative_posts": 4,
+      "share_of_negative_pct": 12.5,
+      "dominant_emotion": "Other",
+      "avg_confidence": 0.96,
+      "sample_evidences": [
+        "Flight cancelled and told I won't receive a travel voucher for the inconvenience. Is that really your policy?",
+        "after over an hour was too frustrated and had to hang up.",
+        "frustrating indeed especially when no one knows what the issue is..."
+      ]
+    },
+    {
+      "topic": "pricing & booking",
+      "negative_posts": 3,
+      "share_of_negative_pct": 9.4,
+      "dominant_emotion": "Other",
+      "avg_confidence": 0.95,
+      "sample_evidences": [
+        "Been doing it for years, now get message can't be done online?",
+        "After an hour and a half then it came back damaged. Not happy 😣",
+        "Southwest Airlines Southwest is currently awaiting government approval for this route. Do we know when it will be official?"
+      ]
+    }
+  ],
+  "emerging_topics": [
+    {
+      "theme": "Campaigns & Brand Loyalty (#DestinationDragons)",
+      "post_count": 29,
+      "share_pct": 24.8,
+      "Positive": 23,
+      "Neutral": 1,
+      "Negative": 5
+    },
+    {
+      "theme": "Customer Service & Long Hold Times",
+      "post_count": 18,
+      "share_pct": 15.4,
+      "Positive": 12,
+      "Neutral": 2,
+      "Negative": 4
+    },
+    {
+      "theme": "Flight Cancellations & Delays",
+      "post_count": 12,
+      "share_pct": 10.3,
+      "Positive": 3,
+      "Neutral": 3,
+      "Negative": 6
+    },
+    {
+      "theme": "Baggage, Boarding & Check-In",
+      "post_count": 10,
+      "share_pct": 8.5,
+      "Positive": 6,
+      "Neutral": 2,
+      "Negative": 2
+    },
+    {
+      "theme": "Booking, Fares & Reward Points",
+      "post_count": 8,
+      "share_pct": 6.8,
+      "Positive": 3,
+      "Neutral": 2,
+      "Negative": 3
+    },
+    {
+      "theme": "In-Flight Wi-Fi, App & Website",
+      "post_count": 7,
+      "share_pct": 6.0,
+      "Positive": 3,
+      "Neutral": 2,
+      "Negative": 2
+    }
+  ]
+}
