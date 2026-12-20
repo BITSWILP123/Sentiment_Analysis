@@ -1,0 +1,938 @@
+[
+  {
+    "post_id": "TW_001",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "I always book flights a day before I need to be somewhere as SWA consistent Cancelled Flights/delays",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "TW_002",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "I am trying to change a ticket for travel on Monday that cannot be changed online. Anyway faster than waiting on hold?",
+    "confidence": 0.97
+  },
+  {
+    "post_id": "TW_003",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "pricing & booking",
+    "evidence": "Been doing it for years, now get message can't be done online?",
+    "confidence": 0.96
+  },
+  {
+    "post_id": "TW_004",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "Why can we no longer change trips with a companion online? Been doing it for years, now get message can't be done online?",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_005",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "Customer relations still not open....in Texas?!",
+    "confidence": 0.94
+  },
+  {
+    "post_id": "TW_006",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "early bird, great staff, loved flight",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_007",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "SGF, Tulsa, SWA",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_008",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "lives in Tulsa, waiting for a chance",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_009",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "phone dead, refund confirmation",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_010",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "how to get one",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_011",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "Why do you have to be 18?",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_012",
+    "sentiment": "Positive",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "you're really going to let and get the best of you?",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_013",
+    "sentiment": "Positive",
+    "emotion": "Other",
+    "topic": "pricing & booking",
+    "evidence": "Great job with the Passbook integration!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_014",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "I had to switch airlines and eat the difference (which was not insubstantial)",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_015",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "Oh my gosh! Going to dm you now! Thank you!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_016",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "well timed tweet",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_017",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "can you link the article",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_018",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "thank you!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_019",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "stewardess really funny",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_020",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "FREE cable out of this world technology",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_021",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "Southwest Airlines Amazing customer service as well. Will definitely fly with you guys again if my instrument is involved.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "TW_022",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "I'm so sorry for your frustration. Did you get rebooked? ^SW",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_023",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "pricing & booking",
+    "evidence": "Southwest Airlines I want to file a formal complaint against a disgruntled employee @ LaGuardia who ruined mltple people's travel plans yesterday",
+    "confidence": 0.6
+  },
+  {
+    "post_id": "TW_024",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "baggage & boarding",
+    "evidence": "Southwest Airlines LUVed the SJC gate 23 agent this am who boarded flight 372 to DAL. Didn't get his name. He represents your brand so well.",
+    "confidence": 0.5
+  },
+  {
+    "post_id": "TW_025",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "brand reputation",
+    "evidence": "Southwest Airlines can tweet through the weekend/ bad weather, but closes down customer relations center to process refunds for Cancelled Flighted flights.",
+    "confidence": 0.4
+  },
+  {
+    "post_id": "TW_026",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "had easier cheaper ways from TPA to PDX but stuck w u.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_027",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "the crew of 4649 has been great to us today. Traveling from Ft. Lauderdale to Louisville with 2 kids 7 and under.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_028",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "still there? I was posted up in Downtown waiting for y'all. On my way!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_029",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "All's well. I got comped with multiple other bags which just made my day!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_030",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "I will tell marry a lamp if you give me tickets to the Vegas show please I am desperate.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_031",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "we can let #bags flutter because we charge travelers that had to change dates",
+    "confidence": 0.85
+  },
+  {
+    "post_id": "TW_032",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "Southwest Airlines just added #passbook support to their iOS application!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_033",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "pricing & booking",
+    "evidence": "Southwest Airlines why the delay on Flight 423 BDL to MCO?",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_034",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "baggage & boarding",
+    "evidence": "Southwest Airlines oops, Sorry, Done",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_035",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "brand reputation",
+    "evidence": "Southwest Airlines: why no charging station in SAN?",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_036",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "I am but it says yall are sold out.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_037",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "getting the run around today with customer service & disconnected customer relations # given twice. Help!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_038",
+    "sentiment": "Neutral",
+    "emotion": "uncertainty",
+    "topic": "pricing & booking",
+    "evidence": "Site doesn't seem to display fields for the middle trip when I add the 3rd.",
+    "confidence": 0.85
+  },
+  {
+    "post_id": "TW_039",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "Hey there, can you follow us so we can DM you a question:) 😁",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_040",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Other",
+    "evidence": "DM you a question",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "TW_041",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "Flight 4179 was Cancelled Flightled for no apparent reason.",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_042",
+    "sentiment": "Neutral",
+    "emotion": "uncertainty",
+    "topic": "service quality",
+    "evidence": "need to train employees",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_043",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "already signed up",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "TW_044",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "I love you but your bringing me down, an hour late flight leaving and now we're sitting in the runway for 20 minutes 😥",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_045",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "Contextual sentiment cues in post",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_046",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "thank u for not leaving me nice job running thru the airport to catch your connecting flight",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_047",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "Contextual sentiment cues in post",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_048",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "pricing & booking",
+    "evidence": "round-trip tickets just arrived for our auction at the Post-Masters Invitational! Thanks Southwest!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_049",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "baggage & boarding",
+    "evidence": "about time! Thank you!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_050",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "brand reputation",
+    "evidence": "i got the call from RDU that my baggage is there except that doesn't help me bc i can't get it until I'm flying back home.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_051",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "I was on hold for over 2 hours and my call got disconnected. Thanks a lot.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "TW_052",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "Flight cancelled and told I won't receive a travel voucher for the inconvenience. Is that really your policy?",
+    "confidence": 0.97
+  },
+  {
+    "post_id": "TW_053",
+    "sentiment": "Negative",
+    "emotion": "sadness",
+    "topic": "pricing & booking",
+    "evidence": "After an hour and a half then it came back damaged. Not happy 😣",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_054",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "Only an hour long but one of the best flights I've ever had. Kudos to flight crew and airline in general.",
+    "confidence": 0.99
+  },
+  {
+    "post_id": "TW_055",
+    "sentiment": "Positive",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "#getmeoffthisbird",
+    "confidence": 0.99
+  },
+  {
+    "post_id": "TW_056",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "rebooked thru Dallas but I hear they are expecting an ice storm",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_057",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "flight operations & delays",
+    "evidence": "my first flight ever and flight #4251 is already having technical issues. Faaaannntastic.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_058",
+    "sentiment": "Neutral",
+    "emotion": "uncertainty",
+    "topic": "pricing & booking",
+    "evidence": "You could have just said 'We don't know'",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_059",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Other",
+    "evidence": "Your Terry is our hero. Got my husband back thru security to retrieve his cellphone in Austin. Terry (#85832)",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_060",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Other",
+    "evidence": "Runway Girl",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_061",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "kudos to the crew of flight 1050 to GRR for making a very special memory for a sweet young passenger, and her Momma.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "TW_062",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "after over an hour was too frustrated and had to hang up.",
+    "confidence": 0.97
+  },
+  {
+    "post_id": "TW_063",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "pricing & booking",
+    "evidence": "Contextual sentiment cues in post",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_064",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "brand reputation",
+    "evidence": "Congrats to these fans who are seeing #DestinationDragons in L.A.! SLC, you're next!",
+    "confidence": 0.99
+  },
+  {
+    "post_id": "TW_065",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "Contextual sentiment cues in post",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_066",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "What an awesome flight Dallas 2 NY.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_067",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "flight operations & delays",
+    "evidence": "oh no worries. Just have never seen that before until today. I mean…it is a great card 😊",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_068",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "pricing & booking",
+    "evidence": "Never lets me down!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_070",
+    "sentiment": "Negative",
+    "emotion": "sadness",
+    "topic": "service quality",
+    "evidence": "I have planned a trip to #CostaRica for pennies! #VacaTime ✈️presso",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_071",
+    "sentiment": "Negative",
+    "emotion": "sadness",
+    "topic": "flight operations & delays",
+    "evidence": "frustrating indeed especially when no one knows what the issue is...",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_072",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "can u better define the 'plus one smaller type' item on carry on requirements?",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_073",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "im not thinking of thank you",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_074",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "knowing who checked your bag",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "TW_075",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "proves to be the best airlines",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "TW_076",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "flight operations & delays",
+    "evidence": "I can go. I want to badly!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "TW_077",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "remember that time you lost my husbands bags?",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_078",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "your phone lines suck.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_079",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Other",
+    "evidence": "LUV! your new Luv Television Commercials.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_080",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Other",
+    "evidence": "any plans to implement a call-back system on your reFlight Booking Problems line?",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_081",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "book.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_082",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "Contextual sentiment cues in post",
+    "confidence": 0.75
+  },
+  {
+    "post_id": "TW_083",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "flight operations & delays",
+    "evidence": "could you tell me if any upgrades are available on a flight out of STL tomorrow morning.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_084",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "pricing & booking",
+    "evidence": "Southwest Airlines Love Southwest. You guys have been good to me!",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_085",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "brand reputation",
+    "evidence": "#takemeback",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_086",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Other",
+    "evidence": "bag in possession but no clothes in bag?",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_087",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "Flight delayed by 2 hours but managed to make it to SF!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_088",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "Flight is important to everyone. Next time, we won't get our luggage properly transferred.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_089",
+    "sentiment": "Neutral",
+    "emotion": "uncertainty",
+    "topic": "service quality",
+    "evidence": "Bribery from the company",
+    "confidence": 0.65
+  },
+  {
+    "post_id": "TW_090",
+    "sentiment": "Neutral",
+    "emotion": "uncertainty",
+    "topic": "service quality",
+    "evidence": "No response",
+    "confidence": 0.45
+  },
+  {
+    "post_id": "TW_091",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "I will stick with flying for free anywhere that Southwest goes",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "TW_092",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "due to an apparent water issue that checked out fine during the checks my husband and I already had to deal with our first",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_093",
+    "sentiment": "Neutral",
+    "emotion": "uncertainty",
+    "topic": "Other",
+    "evidence": "don't see an option in my account",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_094",
+    "sentiment": "Neutral",
+    "emotion": "uncertainty",
+    "topic": "Other",
+    "evidence": "stuck in Fort Lauderdale",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_095",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "on hold 4 long time now, need to get out there ASAP",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_096",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "Other",
+    "evidence": "Miss the Warm Weather",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_097",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "can't fly in precipitation and has planes that don't work after 5. 3rd airline had better be a charm tomorrow",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_098",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "Southwest Airlines I have a voucher w swa that expires 4/10. An extension would be a lot of luv",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_099",
+    "sentiment": "Negative",
+    "emotion": "uncertainty",
+    "topic": "pricing & booking",
+    "evidence": "Southwest Airlines Southwest is currently awaiting government approval for this route. Do we know when it will be official?",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_101",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "Southwest Airlines Password reset email is incredibly slow to arrive today. Checked spam folder, too. Web site says a few minutes, but 15:",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_102",
+    "sentiment": "Negative",
+    "emotion": "uncertainty",
+    "topic": "flight operations & delays",
+    "evidence": ".Southwest Airlines I finally hung up after 2 hours and was not able to get the flight I needed. #stuckintampa 😞",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_104",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "promise to not unfollow",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_105",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "will do if followed back",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_106",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "mobile boarding passes",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_107",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "great flight",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_108",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "just left",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_109",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "I'm on the 10:55 flight!",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "TW_110",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "Thank you!",
+    "confidence": 0.97
+  },
+  {
+    "post_id": "TW_111",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "Thank you for your time!",
+    "confidence": 0.96
+  },
+  {
+    "post_id": "TW_112",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "10 revenue flights since the beginning of 2015?",
+    "confidence": 0.94
+  },
+  {
+    "post_id": "TW_113",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "service quality",
+    "evidence": "So glad u guys do business w/ more class than UR competitors 😏",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_114",
+    "sentiment": "Negative",
+    "emotion": "Other",
+    "topic": "service quality",
+    "evidence": "enter every contest for #DestinationDragons and lose",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_115",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "flight operations & delays",
+    "evidence": "Awwweesssooomee!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_116",
+    "sentiment": "Positive",
+    "emotion": "Other",
+    "topic": "pricing & booking",
+    "evidence": "info important to owner.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_117",
+    "sentiment": "Neutral",
+    "emotion": "Other",
+    "topic": "baggage & boarding",
+    "evidence": "me and my group could use some nice cold drinks once we get in the air...",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_118",
+    "sentiment": "Positive",
+    "emotion": "Other",
+    "topic": "brand reputation",
+    "evidence": "Congrats!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "TW_119",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "service quality",
+    "evidence": "40 minutes still haven't talked to one person",
+    "confidence": 0.8
+  },
+  {
+    "post_id": "TW_120",
+    "sentiment": "Neutral",
+    "emotion": "joy",
+    "topic": "flight operations & delays",
+    "evidence": "I would love a great deal from BWI to Las Memorial Day weekend aka my Bday Weekend 😬",
+    "confidence": 0.9
+  }
+]
